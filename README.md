@@ -36,6 +36,10 @@ Switch to drawing mode from design mode
 ![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
 
 ## OUTPUT
+[EX5.1 DRAWING.pdf](https://github.com/user-attachments/files/35814969/EX5.1.DRAWING.pdf)
+
+<img width="897" height="632" alt="image" src="https://github.com/user-attachments/assets/55396003-c4f2-4fac-89c6-7daf2aa05629" />
+<img width="817" height="593" alt="image" src="https://github.com/user-attachments/assets/e46bd22a-0ba9-422f-9274-8b7e334c722f" />
 
 
 ## RESULT:
